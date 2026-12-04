@@ -139,6 +139,16 @@ ul{list-style:none}
 .aud h3{font-size:16.5px;margin-bottom:8px}
 .aud p{color:var(--ink-soft);font-size:14.5px}
 
+/* FOR BUSINESS */
+.biz{background:var(--white)}
+.biz .aud{background:var(--bg)}
+.biz__terms{display:flex;flex-wrap:wrap;align-items:center;gap:14px 36px;margin-top:28px;padding:22px 26px;border:1px solid var(--line);border-radius:var(--radius);background:var(--accent-soft)}
+.biz__term{display:flex;flex-direction:column;line-height:1.35}
+.biz__term b{font-family:'Manrope',sans-serif;font-weight:800;font-size:16px;color:var(--accent-dark)}
+.biz__term span{font-size:13.5px;color:var(--ink-soft)}
+.biz__cta{margin-left:auto}
+@media (max-width:900px){.biz__cta{margin-left:0;width:100%}}
+
 /* STEPS */
 .steps{background:var(--white)}
 .steps__grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
